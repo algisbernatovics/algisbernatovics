@@ -1,0 +1,80 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
+    <img src="assets/hero-light.png" width="100%" alt="Algis Bernatovics — Full-stack web developer (PHP/Laravel, Go, Next.js, Linux)">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/algisbernatovics"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:algis.bernatovics@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Dobele,_Latvia-open_to_hybrid_/_remote-0a0b0f?style=for-the-badge&labelColor=161922" alt="Dobele, Latvia — open to hybrid or remote">
+</p>
+
+<p align="center">
+  Full-stack web developer at <strong>Ino Studio</strong> (Riga, hybrid).<br>
+  I build and maintain production web applications in <strong>PHP/Laravel</strong> and <strong>Go/Next.js</strong> — legacy modernisation, payment integrations, and static-first frontends. Daily driver: <strong>Linux</strong>.
+</p>
+
+
+## Selected work
+
+<table>
+  <tr>
+    <th>Project</th>
+    <th>Architecture &amp; highlights</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/rick-and-morty-nextjs"><strong>Rick and Morty Explorer</strong></a><br><sub><a href="https://rickmorty-hub.vercel.app">Live demo &rarr;</a></sub></td>
+    <td>1,056 statically exported pages, lazy client search, Lighthouse 95–100, CI with unit + smoke tests · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/hw-monitor-widget"><strong>HW Monitor Widget</strong></a></td>
+    <td>GNOME Wayland panel for CPU, GPU, VRAM, disk and network; a Python <code>systemd</code> service samples hardware off the compositor thread · <code>v0.1.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/rick-and-morty-api-client"><strong>Rick and Morty API Client</strong></a><br><sub>Original build · archived</sub></td>
+    <td>The original build, before the rewrite: PHP MVC with FastRoute, Twig and Symfony Cache · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/nginx-config-manager"><strong>nginx-config-manager</strong></a></td>
+    <td>Bash menu for enabling, disabling, editing and removing nginx site configs · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/coding-challenges"><strong>Coding challenges</strong></a></td>
+    <td>Take-home assessments for Zabbix, Divi Grupa and Magebit: PHP, PHPUnit, algorithms · <code>2023</code></td>
+  </tr>
+</table>
+
+
+## Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.png">
+    <img src="assets/stack-light.png" width="100%" alt="Tech stack: backend PHP, Laravel, Go — frontend TypeScript, React, Next.js — data and infra PostgreSQL, Docker, Nginx — testing Playwright, PHPUnit, Vitest on Linux">
+  </picture>
+</p>
+
+
+## Take-home assessments
+
+Completed for **Zabbix**, **Divi Grupa** and **Magebit** (2023) — PHP, PHPUnit and algorithm exercises from their hiring processes.
+
+<p>
+  <img src="https://img.shields.io/badge/Zabbix-2023-0a0b0f?style=flat-square&labelColor=161922" alt="Zabbix 2023">
+  <img src="https://img.shields.io/badge/Divi_Grupa-2023-0a0b0f?style=flat-square&labelColor=161922" alt="Divi Grupa 2023">
+  <img src="https://img.shields.io/badge/Magebit-2023-0a0b0f?style=flat-square&labelColor=161922" alt="Magebit 2023">
+  &nbsp;<a href="https://github.com/algisbernatovics/coding-challenges"><strong>View solutions &rarr;</strong></a>
+</p>
+
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/algisbernatovics) &middot; [algis.bernatovics@gmail.com](mailto:algis.bernatovics@gmail.com) &middot; Dobele, Latvia
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
