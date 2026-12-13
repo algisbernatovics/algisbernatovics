@@ -18,7 +18,7 @@
 </p>
 
 
-## Selected work
+## Selected projects
 
 <table>
   <tr>
