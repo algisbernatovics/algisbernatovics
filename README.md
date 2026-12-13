@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/algisbernatovics"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="assets/Algis_Bernatovics_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-1f883d?style=for-the-badge&labelColor=161922" alt="Download CV (PDF, one page)"></a>
   <a href="mailto:algis.bernatovics@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Dobele,_Latvia-open_to_hybrid_/_remote-0a0b0f?style=for-the-badge&labelColor=161922" alt="Dobele, Latvia — open to hybrid or remote">
 </p>
@@ -73,7 +74,7 @@ Completed for **Zabbix**, **Divi Grupa** and **Magebit** (2023) — PHP, PHPUnit
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/algisbernatovics) &middot; [algis.bernatovics@gmail.com](mailto:algis.bernatovics@gmail.com) &middot; Dobele, Latvia
+[LinkedIn](https://www.linkedin.com/in/algisbernatovics) &middot; [algis.bernatovics@gmail.com](mailto:algis.bernatovics@gmail.com) &middot; [CV (PDF)](assets/Algis_Bernatovics_CV.pdf) &middot; Dobele, Latvia
 
 ## License
 
