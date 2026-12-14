@@ -28,7 +28,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/algisbernatovics/rick-and-morty-nextjs"><strong>Rick and Morty Explorer</strong></a><br><sub><a href="https://rickmorty-hub.vercel.app">Live demo &rarr;</a></sub></td>
-    <td><strong>Static-export case study:</strong> 1,056 pages, lazy search index (23 KB gz), Lighthouse 89–100, 20 unit + 9 smoke checks in CI · <code>v1.0.0</code></td>
+    <td><strong>Codelex PHP MVC course project rewritten</strong> as a static-export case study: 1,056 pages, lazy search index (23 KB gz), Lighthouse 89–100, 20 unit + 9 smoke checks in CI · <code>v1.0.0</code></td>
   </tr>
   <tr>
     <td><a href="https://github.com/algisbernatovics/hw-monitor-widget"><strong>HW Monitor Widget</strong></a></td>
