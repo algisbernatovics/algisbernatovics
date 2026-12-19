@@ -15,7 +15,7 @@
 
 <p align="center">
   Full-stack web developer at <strong>Ino Studio</strong> (Riga, hybrid).<br>
-  I build and maintain production web applications in <strong>PHP/Laravel</strong> and <strong>Go/Next.js</strong> — legacy modernisation, payment integrations, and static-first frontends. Daily driver: <strong>Linux</strong>.
+  I build and maintain production web applications in <strong>PHP/Laravel</strong> and <strong>Go/Next.js</strong> — legacy modernisation, payment integrations, and static-first frontends. I also run local LLMs on a dual-GPU Linux machine and build the tooling around them. Daily driver: <strong>Linux</strong>.
 </p>
 
 
@@ -37,6 +37,10 @@
   <tr>
     <td><a href="https://github.com/algisbernatovics/llama-server"><strong>llama-server</strong></a></td>
     <td>Self-hosted llama.cpp router for Hermes: disk-driven presets, dual-GPU profiles for RTX 3080 + GTX 1080, idle unload and measurement tooling · Python tests in CI · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/ai-snake"><strong>AI Snake</strong></a><br><sub><a href="https://llama-snake.vercel.app">Live demo &rarr;</a></sub></td>
+    <td>Next.js snake game generated from a single prompt by a local Qwen4-35B-A3B model served through <code>llama-server</code> · end-to-end proof of the dual-GPU inference stack · <code>v1.0.0</code></td>
   </tr>
   <tr>
     <td><a href="https://github.com/algisbernatovics/rick-and-morty-api-client"><strong>Rick and Morty API Client</strong></a><br><sub>Original build · archived</sub></td>
