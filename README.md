@@ -35,6 +35,10 @@
     <td>GNOME Wayland panel for CPU, GPU, VRAM, disk and network; a Python <code>systemd</code> service samples hardware off the compositor thread · <code>v0.1.0</code></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/algisbernatovics/llama-server"><strong>llama-server</strong></a></td>
+    <td>Self-hosted llama.cpp router for Hermes: disk-driven presets, dual-GPU profiles for RTX 3080 + GTX 1080, idle unload and measurement tooling · Python tests in CI · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/algisbernatovics/rick-and-morty-api-client"><strong>Rick and Morty API Client</strong></a><br><sub>Original build · archived</sub></td>
     <td>The original build, before the rewrite: PHP MVC with FastRoute, Twig and Symfony Cache · <code>v1.0.0</code></td>
   </tr>
