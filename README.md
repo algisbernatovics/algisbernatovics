@@ -27,32 +27,28 @@
     <th>Architecture &amp; highlights</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/algisbernatovics/rick-and-morty-nextjs"><strong>Rick and Morty Explorer</strong></a><br><sub><a href="https://rickmorty-hub.vercel.app">Live demo &rarr;</a></sub></td>
+    <td><a href="https://github.com/algisbernatovics/rick-and-morty-nextjs"><strong>Rick and Morty Explorer</strong></a><br><sub><a href="https://rickmorty-hub.vercel.app">Live demo &rarr;</a> &middot; <a href="https://github.com/algisbernatovics/rick-and-morty-api-client">Original PHP build (archived)</a></sub></td>
     <td><strong>Codelex PHP MVC course project rewritten</strong> as a static-export case study: 1,056 pages, lazy search index (22 KiB gz), Lighthouse 89–100, 20 unit + 9 smoke checks in CI · <code>v1.0.0</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/lite-tube-nextjs"><strong>LiteTube</strong></a><br><sub><a href="https://ltube.vercel.app">Live demo &rarr;</a></sub></td>
+    <td>Focused YouTube client in Next.js 16 App Router + React 19 (strict TypeScript): search and trending feeds, playlists with repeat/shuffle, cross-tab local favorites, YouTube Data API with public-page fallback, unembeddable-video auto-skip · 107 Vitest + 11 Playwright in CI</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/algisbernatovics/llama-server"><strong>Llama Server</strong></a></td>
+    <td>Self-hosted llama.cpp router for Hermes: disk-driven presets, dual-GPU profiles for RTX 3080 + GTX 1080, idle unload and measurement tooling · Python tests in CI · <code>v1.0.0</code></td>
   </tr>
   <tr>
     <td><a href="https://github.com/algisbernatovics/hw-monitor-widget"><strong>HW Monitor Widget</strong></a></td>
     <td>GNOME Wayland panel for CPU, GPU, VRAM, disk and network; a Python <code>systemd</code> service samples hardware off the compositor thread · <code>v0.1.0</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/algisbernatovics/llama-server"><strong>llama-server</strong></a></td>
-    <td>Self-hosted llama.cpp router for Hermes: disk-driven presets, dual-GPU profiles for RTX 3080 + GTX 1080, idle unload and measurement tooling · Python tests in CI · <code>v1.0.0</code></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/algisbernatovics/ai-snake"><strong>AI Snake</strong></a><br><sub><a href="https://llama-snake.vercel.app">Live demo &rarr;</a></sub></td>
     <td>Next.js snake game generated from a single prompt by a local Qwen4-35B-A3B model served through <code>llama-server</code> · end-to-end proof of the dual-GPU inference stack · <code>v1.0.0</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/algisbernatovics/rick-and-morty-api-client"><strong>Rick and Morty API Client</strong></a><br><sub>Original build · archived</sub></td>
-    <td>The original build, before the rewrite: PHP MVC with FastRoute, Twig and Symfony Cache · <code>v1.0.0</code></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/algisbernatovics/nginx-config-manager"><strong>nginx-config-manager</strong></a></td>
+    <td><a href="https://github.com/algisbernatovics/nginx-config-manager"><strong>Nginx Config Manager</strong></a></td>
     <td>Bash menu for enabling, disabling, editing and removing nginx site configs · <code>v1.0.0</code></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/algisbernatovics/coding-challenges"><strong>Coding challenges</strong></a></td>
-    <td>Take-home assessments for Zabbix, Divi Grupa and Magebit: PHP, PHPUnit, algorithms · <code>2023</code></td>
   </tr>
 </table>
 
