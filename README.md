@@ -43,8 +43,8 @@
     <td>GNOME Wayland panel for CPU, GPU, VRAM, disk and network; a Python <code>systemd</code> service samples hardware off the compositor thread · <code>v0.1.0</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/algisbernatovics/ai-snake"><strong>AI Snake</strong></a><br><sub><a href="https://llama-snake.vercel.app">Live demo &rarr;</a></sub></td>
-    <td>Next.js snake game generated from a single prompt by a local Qwen4-35B-A3B model served through <code>llama-server</code> · end-to-end proof of the dual-GPU inference stack · <code>v1.0.0</code></td>
+    <td><a href="https://github.com/algisbernatovics/llama-snake"><strong>Llama Snake</strong></a><br><sub><a href="https://llama-snake.vercel.app">Live hub &rarr;</a></sub></td>
+    <td>One prompt, three local models (Gemma4-26B, Qwen3.6-35B-A3B, Qwen4-35B-A3B), three generated Next.js snake games on a dual-GPU desktop — playable hub + benchmark; Qwen4 best in my playtest, Gemma kept as generated · MIT</td>
   </tr>
   <tr>
     <td><a href="https://github.com/algisbernatovics/nginx-config-manager"><strong>Nginx Config Manager</strong></a></td>
